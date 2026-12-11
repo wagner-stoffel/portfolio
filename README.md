@@ -15,6 +15,48 @@ I connect **project delivery, business analysis, artificial intelligence, and wo
 
 ## Selected cases
 
+### [Training Arena — Corporate Training Games](projects/17-training-arena/README.md)
+
+**Stack:** HTML5 · CSS3 · Vanilla JavaScript · Gamification  
+**Status:** Offline MVP published.
+
+I developed a self-contained application for instructor-led corporate training, combining a timed quiz, decision simulations, concept matching and a cooperative investigation. The fourth game asks teams to review documents, identify evidence and propose a process intervention. [Technical repository](https://github.com/wagner-stoffel/training_arena).
+
+### [PRIME Lab — Scientific Computing Workbench](projects/16-prime-lab/README.md)
+
+**Stack:** Python · C · R · Statistics · Symbolic mathematics  
+**Status:** Local study prototype; source repository private.
+
+I developed a local scientific computing workbench for exploring mathematics, descriptive statistics and programming. The project brings together calculation, visualisation and language-specific experimentation in a single study environment.
+
+### [JARS MiniERP — Educational Business Management](projects/15-educational-minierp/README.md)
+
+**Stack:** HTML5 · CSS · JavaScript · Business process design  
+**Status:** Independent MVP; source repository private.
+
+I designed an educational ERP prototype to help student-run enterprises connect purchases, production, sales, inventory and financial results. The offline application demonstrates how business transactions can support financial literacy and operational management.
+
+### [Meridian — Enterprise Management Lab](projects/14-meridian-enterprise-lab/README.md)
+
+**Stack:** React · FastAPI · PostgreSQL · Docker Compose · SQL · Power BI  
+**Status:** Validated local baseline v3.1.0; public documentation checkpoint.
+
+I developed an integrated enterprise management laboratory using synthetic records to explore transactional processes, financial controlling, business intelligence and operational decision support. The documented baseline covers purchasing, inventory, sales, finance, production and other business functions. [Technical repository](https://github.com/wagner-stoffel/meridian-enterprise-lab).
+
+### [WS-02 — Retail Intelligence](projects/13-retail-intelligence/README.md)
+
+**Stack:** Python · Google Sheets · SQLite · SQL · Power BI  
+**Status:** v0.4 milestone published; executive dashboard candidate implemented locally.
+
+I built an analytical workflow for a simulated consumer electronics retailer, covering data quality, commercial performance, profitability, discount scenarios and executive reporting. The audit identified twelve below-cost sales records in a single simulated store and month. [Technical repository](https://github.com/wagner-stoffel/ws-02-retail-intelligence).
+
+### [ChessPrep — Evidence-based Chess Preparation](projects/12-chessprep/README.md)
+
+**Stack:** Python · Streamlit · Chess.com public API · PGN  
+**Status:** v0.1 published; live API integration not verified in the build environment.
+
+I built a pre-match preparation tool that compares completed public games, opening preferences and recent form to produce separate plans for White and Black. The recommendations are deterministic and based on observed game samples. [Technical repository](https://github.com/wagner-stoffel/chessprep).
+
 ### [AMPLIFY — Agentic AI Sales & Business Development Automation](projects/11-amplify-sales-prospecting/README.md)
 
 **Stack:** n8n · OpenAI · MCP · Firecrawl · Hunter.io · Claude · Pipedrive · Gmail  
@@ -115,6 +157,10 @@ I prepared the [HomeLab AI architecture and configuration](https://github.com/wa
 - [Delivery method](docs/delivery-method.md): approach to scope, process analysis, delivery, risks, and validation.
 - [Case study template](docs/case-study-template.md): structure for documenting completed implementations and observed results.
 
+## Portfolio hub maintenance
+
+This repository is the central catalogue of my professional projects. Each new project should be registered here and on the Projects page, with a concise case study, its current validation status and a link to its technical repository when public. Private projects are represented by public-safe summaries only; their source repositories remain private. The n8n field lab is indexed separately below its existing section.
+
 ## Portfolio website
 
 - [Home](index.html) — current professional focus
@@ -165,6 +211,18 @@ portfolio/
     │   └── README.md
     ├── 10-ai-web-search-pipeline/
     │   └── README.md
-    └── 11-amplify-sales-prospecting/
+    ├── 11-amplify-sales-prospecting/
+    │   └── README.md
+    ├── 12-chessprep/
+    │   └── README.md
+    ├── 13-retail-intelligence/
+    │   └── README.md
+    ├── 14-meridian-enterprise-lab/
+    │   └── README.md
+    ├── 15-educational-minierp/
+    │   └── README.md
+    ├── 16-prime-lab/
+    │   └── README.md
+    └── 17-training-arena/
         └── README.md
 ```
