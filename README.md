@@ -15,6 +15,24 @@ I connect **project delivery, business analysis, artificial intelligence, and wo
 
 ## Selected cases
 
+### [Meridian — Enterprise Management Lab](https://github.com/wagner-stoffel/meridian-enterprise-lab)
+
+I modelled purchasing, production, sales and double-entry accounting for a simulated industrial business. The locally validated baseline connects 132,374 synthetic records across 20 operational tables to three Power BI report pages. The public repository documents the implementation and its audit results.
+
+**Stack:** React · FastAPI · PostgreSQL · Power BI
+
+### [WS-02 — Retail Intelligence](https://github.com/wagner-stoffel/ws-02-retail-intelligence)
+
+I analysed sales, discounts and costs across six simulated retail units. In the Porto Alegre sample, I traced a gross loss of BRL 3,988.79 to 12 sales records and modelled how discount limits would affect margins.
+
+**Stack:** Python · SQLite · Google Sheets · Power BI
+
+### [ChessPrep](https://github.com/wagner-stoffel/chessprep)
+
+I built a Streamlit app that compares two players’ completed Chess.com games. It identifies openings they both play and generates separate preparation plans for White and Black, with a downloadable Markdown report.
+
+**Stack:** Python · Streamlit · Chess.com public API
+
 ### [AMPLIFY — Agentic AI Sales & Business Development Automation](projects/11-amplify-sales-prospecting/README.md)
 
 **Stack:** n8n · OpenAI · MCP · Firecrawl · Hunter.io · Claude · Pipedrive · Gmail  
