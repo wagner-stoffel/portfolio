@@ -174,6 +174,8 @@ The website is an independent, lightweight HTML/CSS implementation. Preview loca
 
 The portfolio is a static website. Run `node scripts/build.mjs` with Node.js 22 to validate local links and assemble the public site in `dist/`. Preview the build with `python -m http.server 8000 --directory dist`. No dependencies or framework installation are required.
 
+Both Vercel projects use Node.js 22.x, matching the independent build checks. Node.js 18.x is discontinued and must not be selected.
+
 The version-controlled Vercel configuration uses the Other framework preset, skips dependency installation and serves only `dist/`. The build uses an explicit allowlist of existing public pages, styles and case-study documentation; private source repositories, unreviewed files, credentials and local configuration must not be added. Update the allowlist deliberately when adding public material.
 
 For each connected Vercel project, verify that the Root Directory is the repository root. Confirm a successful deployment and test the home, about, projects and contact pages, stylesheet and case-study links before declaring release acceptance.
