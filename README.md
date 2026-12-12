@@ -170,6 +170,14 @@ This repository is the central catalogue of my professional projects. Each new p
 
 The website is an independent, lightweight HTML/CSS implementation. Preview locally with `python -m http.server 8000`, then open `http://localhost:8000`.
 
+### Vercel deployment
+
+The portfolio is a static website. Run `node scripts/build.mjs` with Node.js 22 to validate local links and assemble the public site in `dist/`. Preview the build with `python -m http.server 8000 --directory dist`. No dependencies or framework installation are required.
+
+The version-controlled Vercel configuration uses the Other framework preset, skips dependency installation and serves only `dist/`. The build uses an explicit allowlist of existing public pages, styles and case-study documentation; private source repositories, unreviewed files, credentials and local configuration must not be added. Update the allowlist deliberately when adding public material.
+
+For each connected Vercel project, verify that the Root Directory is the repository root. Confirm a successful deployment and test the home, about, projects and contact pages, stylesheet and case-study links before declaring release acceptance.
+
 ## Repository structure
 
 ```text
