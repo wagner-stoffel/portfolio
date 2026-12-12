@@ -15,23 +15,47 @@ I connect **project delivery, business analysis, artificial intelligence, and wo
 
 ## Selected cases
 
-### [Meridian — Enterprise Management Lab](https://github.com/wagner-stoffel/meridian-enterprise-lab)
+### [Training Arena — Corporate Training Games](projects/17-training-arena/README.md)
 
-I modelled purchasing, production, sales and double-entry accounting for a simulated industrial business. The locally validated baseline connects 132,374 synthetic records across 20 operational tables to three Power BI report pages. The public repository documents the implementation and its audit results.
+**Stack:** HTML5 · CSS3 · Vanilla JavaScript · Gamification  
+**Status:** Offline MVP published.
 
-**Stack:** React · FastAPI · PostgreSQL · Power BI
+I developed a self-contained application for instructor-led corporate training, combining a timed quiz, decision simulations, concept matching and a cooperative investigation. The fourth game asks teams to review documents, identify evidence and propose a process intervention. [Technical repository](https://github.com/wagner-stoffel/training_arena).
 
-### [WS-02 — Retail Intelligence](https://github.com/wagner-stoffel/ws-02-retail-intelligence)
+### [PRIME Lab — Scientific Computing Workbench](projects/16-prime-lab/README.md)
 
-I analysed sales, discounts and costs across six simulated retail units. In the Porto Alegre sample, I traced a gross loss of BRL 3,988.79 to 12 sales records and modelled how discount limits would affect margins.
+**Stack:** Python · C · R · Statistics · Symbolic mathematics  
+**Status:** Local study prototype; source repository private.
 
-**Stack:** Python · SQLite · Google Sheets · Power BI
+I developed a local scientific computing workbench for exploring mathematics, descriptive statistics and programming. The project brings together calculation, visualisation and language-specific experimentation in a single study environment.
 
-### [ChessPrep](https://github.com/wagner-stoffel/chessprep)
+### [JARS MiniERP — Educational Business Management](projects/15-educational-minierp/README.md)
 
-I built a Streamlit app that compares two players’ completed Chess.com games. It identifies openings they both play and generates separate preparation plans for White and Black, with a downloadable Markdown report.
+**Stack:** HTML5 · CSS · JavaScript · Business process design  
+**Status:** Independent MVP; source repository private.
 
-**Stack:** Python · Streamlit · Chess.com public API
+I designed an educational ERP prototype to help student-run enterprises connect purchases, production, sales, inventory and financial results. The offline application demonstrates how business transactions can support financial literacy and operational management.
+
+### [Meridian — Enterprise Management Lab](projects/14-meridian-enterprise-lab/README.md)
+
+**Stack:** React · FastAPI · PostgreSQL · Docker Compose · SQL · Power BI  
+**Status:** Validated local baseline v3.1.0; public documentation checkpoint.
+
+I developed an integrated enterprise management laboratory using synthetic records to explore transactional processes, financial controlling, business intelligence and operational decision support. The documented baseline covers purchasing, inventory, sales, finance, production and other business functions. [Technical repository](https://github.com/wagner-stoffel/meridian-enterprise-lab).
+
+### [WS-02 — Retail Intelligence](projects/13-retail-intelligence/README.md)
+
+**Stack:** Python · Google Sheets · SQLite · SQL · Power BI  
+**Status:** v0.4 milestone published; executive dashboard candidate implemented locally.
+
+I built an analytical workflow for a simulated consumer electronics retailer, covering data quality, commercial performance, profitability, discount scenarios and executive reporting. The audit identified twelve below-cost sales records in a single simulated store and month. [Technical repository](https://github.com/wagner-stoffel/ws-02-retail-intelligence).
+
+### [ChessPrep — Evidence-based Chess Preparation](projects/12-chessprep/README.md)
+
+**Stack:** Python · Streamlit · Chess.com public API · PGN  
+**Status:** v0.1 published; live API integration not verified in the build environment.
+
+I built a pre-match preparation tool that compares completed public games, opening preferences and recent form to produce separate plans for White and Black. The recommendations are deterministic and based on observed game samples. [Technical repository](https://github.com/wagner-stoffel/chessprep).
 
 ### [AMPLIFY — Agentic AI Sales & Business Development Automation](projects/11-amplify-sales-prospecting/README.md)
 
@@ -133,6 +157,10 @@ I prepared the [HomeLab AI architecture and configuration](https://github.com/wa
 - [Delivery method](docs/delivery-method.md): approach to scope, process analysis, delivery, risks, and validation.
 - [Case study template](docs/case-study-template.md): structure for documenting completed implementations and observed results.
 
+## Portfolio hub maintenance
+
+This repository is the central catalogue of my professional projects. Each new project should be registered here and on the Projects page, with a concise case study, its current validation status and a link to its technical repository when public. Private projects are represented by public-safe summaries only; their source repositories remain private. The n8n field lab is indexed separately below its existing section.
+
 ## Portfolio website
 
 - [Home](index.html) — current professional focus
@@ -141,6 +169,14 @@ I prepared the [HomeLab AI architecture and configuration](https://github.com/wa
 - [Contact](contact.html) — professional links
 
 The website is an independent, lightweight HTML/CSS implementation. Preview locally with `python -m http.server 8000`, then open `http://localhost:8000`.
+
+### Vercel deployment
+
+The portfolio is a static website. Run `node scripts/build.mjs` with Node.js 22 to validate local links and assemble the public site in `dist/`. Preview the build with `python -m http.server 8000 --directory dist`. No dependencies or framework installation are required.
+
+The version-controlled Vercel configuration uses the Other framework preset, skips dependency installation and serves only `dist/`. The build uses an explicit allowlist of existing public pages, styles and case-study documentation; private source repositories, unreviewed files, credentials and local configuration must not be added. Update the allowlist deliberately when adding public material.
+
+For each connected Vercel project, verify that the Root Directory is the repository root. Confirm a successful deployment and test the home, about, projects and contact pages, stylesheet and case-study links before declaring release acceptance.
 
 ## Repository structure
 
@@ -183,6 +219,18 @@ portfolio/
     │   └── README.md
     ├── 10-ai-web-search-pipeline/
     │   └── README.md
-    └── 11-amplify-sales-prospecting/
+    ├── 11-amplify-sales-prospecting/
+    │   └── README.md
+    ├── 12-chessprep/
+    │   └── README.md
+    ├── 13-retail-intelligence/
+    │   └── README.md
+    ├── 14-meridian-enterprise-lab/
+    │   └── README.md
+    ├── 15-educational-minierp/
+    │   └── README.md
+    ├── 16-prime-lab/
+    │   └── README.md
+    └── 17-training-arena/
         └── README.md
 ```
